@@ -1,0 +1,26 @@
+groq>=0.4.0
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+
+# LangGraph and LangChain
+langgraph>=0.0.40
+langchain>=0.1.0
+langchain-groq>=0.1.0
+langchain-community>=0.0.20
+
+# Web UI (API server)
+flask>=3.0.0
+
+# PDF
+pypdf>=4.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+typing-extensions>=4.8.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
